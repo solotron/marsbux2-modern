@@ -1,0 +1,33 @@
+# /etc/conf.d/marsbux2d: config file for /etc/init.d/marsbux2d
+
+# Config file location
+#marsbux2D_CONFIGFILE="/etc/marsbux2/marsbux2.conf"
+
+# What directory to write pidfile to?  (created and owned by $marsbux2D_USER)
+#marsbux2D_PIDDIR="/var/run/marsbux2d"
+
+# What filename to give the pidfile
+#marsbux2D_PIDFILE="${marsbux2D_PIDDIR}/marsbux2d.pid"
+
+# Where to write marsbux2d data (be mindful that the blockchain is large)
+#marsbux2D_DATADIR="/var/lib/marsbux2d"
+
+# User and group to own marsbux2d process
+#marsbux2D_USER="marsbux2"
+#marsbux2D_GROUP="marsbux2"
+
+# Path to marsbux2d executable
+#marsbux2D_BIN="/usr/bin/marsbux2d"
+
+# Nice value to run marsbux2d under
+#marsbux2D_NICE=0
+
+# Additional options (avoid -conf and -datadir, use flags above)
+#marsbux2D_OPTS=""
+
+# The timeout in seconds OpenRC will wait for marsbux2d to terminate
+# after a SIGTERM has been raised.
+# Note that this will be mapped as argument to start-stop-daemon's
+# '--retry' option, which means you can specify a retry schedule
+# here. For more information see man 8 start-stop-daemon.
+marsbux2D_SIGTERM_TIMEOUT=600
