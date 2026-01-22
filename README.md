@@ -3,7 +3,9 @@ marsbux2 Core integration/staging tree
 
 [![Build Status](https://travis-ci.org/marsbux2-project/marsbux2.svg?branch=master)](https://travis-ci.org/marsbux2-project/marsbux2)
 
-https://marsbux2.org
+https://marsbux.org
+
+
 
 What is marsbux2?
 ----------------
