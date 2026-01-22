@@ -17,7 +17,7 @@ out collectively by the network. marsbux2 Core is the name of open source
 software which enables the use of this currency.
 
 For more information, as well as an immediately useable, binary version of
-the marsbux2 Core software, see [https://marsbux2.org](https://marsbux2.org).
+the marsbux2 Core software, see [https://marsbux.com](https://marsbux.com).
 
 License
 -------
